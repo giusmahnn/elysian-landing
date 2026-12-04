@@ -28,5 +28,8 @@ jobs:
             **/.git*
             **/.git*/**
             **/.github/**
+            **/sanity/**
+            **/scripts/**
+            **/.gitignore
             **/.cpanel.yml
             **/README.md

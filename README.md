@@ -1,5 +1,5 @@
 # Elysian Farms & Resort – Landing Page
-Plain HTML + CSS + vanilla JS. No build step. Open `index.html`, or deploy the folder to any static host.
+Plain HTML + CSS + vanilla JS. The Elysian Journal reads published posts directly from Sanity's public Content API in the browser.
 
 ## Update prices / payment details
 Edit **`js/data.js`** only. `null` shows "₦ Price to be announced". Numbers are auto-formatted as ₦ everywhere. Payment fields (`deposit`, `instalmentFrequency`, `duration`, `finalPaymentDeadline`) show the "Contact our team…" fallback until filled. WhatsApp messages are in the same file.
@@ -14,6 +14,9 @@ Valid enquiries redirect to `thank-you.html`. That page contains the Meta Pixel 
 
 ## Deploy
 Upload the folder to Netlify, Vercel (static), GitHub Pages or cPanel. Keep the canonical URL and absolute `og:image` URL in `index.html` aligned with the live domain. After deployment, verify the site in Google Search Console and submit `/sitemap.xml`.
+
+### Publish a Journal post
+Create and publish a **Journal Post** in Sanity Studio. The Journal at `/blog/` lists all published posts, detail links open `/blog/post.html?slug=<slug>`, and the homepage shows the five latest. Content is loaded directly from the public Sanity dataset; no API token or rebuild webhook is required. Add each site origin (for example `https://elysianfarmsandresort.agrolocale.com` and the current dev-tunnel origin) under **Sanity Manage > API > CORS origins**, with credentials disabled. Article pages are client-rendered, so search engines that do not execute JavaScript may not index the full article content.
 
 ## Outstanding placeholders
 All land, building, cottage prices; payment plan details; Privacy Policy and Terms pages; social media URLs; separate wireframe-style hero (the brochure entrance photo is used); landmark/amenity photos are brochure imagery (illustrative).
