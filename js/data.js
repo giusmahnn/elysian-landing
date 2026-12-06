@@ -5,9 +5,8 @@ const ELYSIAN_DATA = {
   phoneDisplay: "+234 813 088 6889",
   prices: {
     land: { sqm300: 3000000, sqm600: 6000000, acre1: 36000000 },
-    buildings: { villa: null, bungalow: null, apartment: null, businessDistrict: null },
     cottages: { bed1: 28000000, bed2: 36000000, bed3: 58000000 },
-    greenhouse: { annualLease: 15000000 }
+    greenhouse: { price: 15000000, annualLeaseFee: 1000000 }
   },
   payment: {
     outright: true,
@@ -22,10 +21,6 @@ const ELYSIAN_DATA = {
     land1acre: "Hello, I am interested in purchasing a 1 Acre plot at Elysian Farms & Resort. Please provide more information.",
     landAll: "Hello, I would like more information about the available plots at Elysian Farms & Resort.",
     greenhouse: "Hello, I am interested in the greenhouse lease opportunity at Elysian Farms & Resort.",
-    villa: "Hello, I am interested in building a Villa at Elysian Farms & Resort. Please share pricing and development guidelines.",
-    bungalow: "Hello, I am interested in building a Bungalow at Elysian Farms & Resort. Please share pricing and development guidelines.",
-    apartment: "Hello, I am interested in developing a Block of Apartments at Elysian Farms & Resort. Please share pricing and development guidelines.",
-    business: "Hello, I am interested in the Business District at Elysian Farms & Resort. Please share pricing and development guidelines.",
     cottage1: "Hello, I am interested in the 1 Bedroom Aduke Cottage. Please provide pricing and payment details.",
     cottage2: "Hello, I am interested in the 2 Bedroom Aduke Cottage. Please provide pricing and payment details.",
     cottage3: "Hello, I am interested in the 3 Bedroom Aduke Cottage. Please provide pricing and payment details.",
